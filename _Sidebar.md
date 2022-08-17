@@ -8,4 +8,5 @@
 * [Node](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Node-Module)
 * [Settings](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Settings-Module)
 * [Skin](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Skin-Module)
+---
 
