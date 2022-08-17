@@ -1,5 +1,8 @@
 **[Home](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki)**
-
+* Getting started (Simple)
+* Getting started (Advanced)
+---
+**Simple Module**
 ---
 **[Advanced Modules](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Advanced-Modules)**
 * [File](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/File-Module)
