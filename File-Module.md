@@ -8,7 +8,7 @@ Argument| Description
 `fileType` | File type, available options:<br />1.  FILE_TYPE_GLTF <br />2. FILE_TYPE_GLB <br />3. FILE_TYPE_GLTF_EMBEDDED <br /> Defaults to `FILE_TYPE_GLB`
 
 ## dump_bucket
-Export the bucket to file. This will delete the variable.
+Export the bucket to file. This **will delete** the variable.
 Parameter | Description
 --- | ---
 `bucket` | The bucket to be exported
