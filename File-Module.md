@@ -1,6 +1,6 @@
 ## create_bucket
 Create a new bucket.
-Paremeter | Description
+Argument| Description
 --- | ---
 `filePath` | Directory to which the file will be exported to, without the name of the file, to use relative pathing start the path with `//`
 `fileName` | Name of the file which will be exported, without the extension (`.gltf` / `.glb`)
