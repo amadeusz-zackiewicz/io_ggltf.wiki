@@ -6,6 +6,7 @@ Argument | Description
 `childNodeID` | The ID of the node that will be the child
 `parentNodeID` | The ID of the node that will be the parent
 ## mesh_to_node
+Add mesh data to this node.
 Argument | Description
 --- | ---
 `bucket` | The bucket to add instructions to
@@ -13,6 +14,7 @@ Argument | Description
 `nodeID` | The ID of the node to append to
 `forceOverride` | Substitute the mesh in case one was already appended. Defaults to `True`
 ## skin_to_node
+Add skin data to this node.
 Argument | Description
 --- | ---
 `bucket` | The bucket to add instructions to
