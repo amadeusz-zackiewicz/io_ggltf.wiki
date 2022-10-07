@@ -1,9 +1,9 @@
 ## based_on_object
 Get the mesh as seen in viewport
-Argument | Description
---- | ---
-`bucket`|
-`objAccessor`| The accessor of the blender object.
+Argument | Type |Description
+--- | --- | --- 
+`bucket`| `Bucket` |
+`objAccessor`| `tuple` or `str` | The accessor of the blender object.
 `normals` | `bool` Should the normals be included. Defaults to `True`
 `tangents` | `bool` Should tangents be calculated Defaults to `False`
 `uvMaps` | `list[str]` Names of the UV maps to include
