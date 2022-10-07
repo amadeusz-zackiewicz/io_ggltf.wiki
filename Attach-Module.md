@@ -1,4 +1,4 @@
-This module can be used to attach data or nodes or add children manually.
+This module can be used to attach data to nodes or add children manually.
 
 ## node_to_node
 Make one node become child of the other node.
