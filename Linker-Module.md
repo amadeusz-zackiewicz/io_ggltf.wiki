@@ -1,3 +1,5 @@
+This module can be used to attach data or nodes or add children manually.
+
 ## node_to_node
 Make one node become child of the other node.
 Argument | Description
@@ -25,7 +27,7 @@ Argument | Description
 `forceOverride` | Substitute the mesh in case one was already appended. Defaults to `True`
 
 # Unsafe
-Any method marked unsafe uses accessors to find the ID automatically, this simple takes the last recorded ID that was return for that accessor. They are useful if you do not know the ID. If they fail, they will throw an exception.
+Any method marked unsafe uses accessors to find the ID automatically, this simply takes the last recorded ID that was return for that accessor. They are useful if you do not know the ID. If they fail, they will throw an exception.
 
 ## node_to_node_unsafe
 Make one node become child of the other node without knowing their IDs.
