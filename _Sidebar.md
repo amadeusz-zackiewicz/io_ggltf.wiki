@@ -5,7 +5,7 @@
 ---
 **[Advanced Modules](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Advanced-Modules)**
 * Getting started (Advanced)
-* [Attach](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Linker-Module)
+* [Attach](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Attach-Module)
 * [File](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/File-Module)
 * [Mesh](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Mesh-Module)
 * [Node](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Node-Module)
