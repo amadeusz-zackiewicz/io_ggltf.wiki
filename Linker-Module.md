@@ -2,67 +2,67 @@ This module can be used to attach data or nodes or add children manually.
 
 ## node_to_node
 Make one node become child of the other node.
-Argument | Description
---- | ---
-`bucket`| 
-`childNodeID` | The ID of the node that will be the child
-`parentNodeID` | The ID of the node that will be the parent
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`childNodeID` | `int` | The ID of the node that will be the child
+`parentNodeID` | `int` | The ID of the node that will be the parent
 
 ## mesh_to_node
 Add mesh data to this node.
-Argument | Description
---- | ---
-`bucket`| 
-`meshID` | The ID of the mesh that will be appended
-`nodeID` | The ID of the node to append to
-`forceOverride` | Substitute the mesh in case one was already appended. Defaults to `True`
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`meshID` | `int` | The ID of the mesh that will be appended
+`nodeID` | `int` | The ID of the node to append to
+`forceOverride` | `bool` | Substitute the mesh in case one was already appended. Defaults to `True`
 
 ## skin_to_node
 Add skin data to this node.
-Argument | Description
---- | ---
-`bucket`| 
-`skinID` | The ID of the skin that will be appended
-`nodeID` | The ID of the node to append to
-`forceOverride` | Substitute the mesh in case one was already appended. Defaults to `True`
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`skinID` | `int` | The ID of the skin that will be appended
+`nodeID` | `int` | The ID of the node to append to
+`forceOverride` | `bool` | Substitute the mesh in case one was already appended. Defaults to `True`
 
 # Unsafe
 Any method marked unsafe uses accessors to find the ID automatically, this simply takes the last recorded ID that was return for that accessor. They are useful if you do not know the ID. If they fail, they will throw an exception.
 
 ## node_to_node_unsafe
 Make one node become child of the other node without knowing their IDs.
-Argument | Description
---- | ---
-`bucket`| 
-`childNodeAccessor` | The accessor of the child node
-`parentNodeAccessor` | The accessor of the parent node
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`childNodeAccessor` | `tuple` or `str` | The accessor of the child node
+`parentNodeAccessor` | `tuple` or `str` | The accessor of the parent node
 
 ## mesh_to_node_unsafe
-Argument | Description
---- | ---
-`bucket`| 
-`meshAccessor` | The accessor of the mesh
-`nodeAccessor` | The accessor of the node
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`meshAccessor` | `tuple` or `str` | The accessor of the mesh
+`nodeAccessor` | `tuple` or `str` | The accessor of the node
 
 ## skin_to_node_unsafe
-Argument | Description
---- | ---
-`bucket`| 
-`skinAccessor` | The accessor of the skin
-`nodeAccessor` | The accessor of the node
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`skinAccessor` | `tuple` or `str` | The accessor of the skin
+`nodeAccessor` | `tuple` or `str` | The accessor of the node
 
 ## skin_to_unsafe_node
 If you know the ID of the skin but not the node
-Argument | Description
---- | ---
-`bucket`| 
-`skinID` | The ID of the skin
-`nodeAccessor` | The accessor of the node
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`skinID` | `int` | The ID of the skin
+`nodeAccessor` | `tuple` or `str` | The accessor of the node
 
 ## mesh_to_unsafe_node
 If you know the ID of the mesh but not the node
-Argument | Description
---- | ---
-`bucket`| 
-`skinID` | The ID of the mesh
-`nodeAccessor` | The accessor of the node
+Argument | Type | Description
+--- | --- | ---
+`bucket`| `Bucket` |
+`skinID` | `int` | The ID of the mesh
+`nodeAccessor` | `tuple` or `str` | The accessor of the node
