@@ -1,3 +1,5 @@
+This module is used to abstract creating a bucket and exporting it to disk.
+
 ## create_bucket
 Create a new bucket.
 Argument| Description
