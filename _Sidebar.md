@@ -1,6 +1,6 @@
-#**[Home](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki)**
+**[Home](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki)**
 
-##[Concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts)
+* [Concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts)
 ---
 **Simple Module**
 * Getting started (Simple)
