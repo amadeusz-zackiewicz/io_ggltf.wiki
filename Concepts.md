@@ -1,4 +1,6 @@
 # Accessor
+Shares name with the glTF data type, but is used in different context.
+
 Accessor is simply a tuple with 2 or 3 strings inside it which are used to find an object or bone. They are expected to be in this order:
 1. Name of the object
 2. Library file path
