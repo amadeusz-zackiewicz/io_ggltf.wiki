@@ -1,11 +1,11 @@
-**[Home](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki)**
+# [Home](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki)
 
 * [Concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts)
 ---
-**Simple Module**
+# Simple Module
 * Getting started (Simple)
 ---
-**[Advanced Modules](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Advanced-Modules)**
+# Advanced Modules
 * [Getting started (Advanced)](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Getting-Started-Advanced)
 * [Attach](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Attach-Module)
 * [File](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/File-Module)

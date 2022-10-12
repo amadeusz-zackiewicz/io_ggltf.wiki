@@ -8,13 +8,14 @@ To get started:
 1. Create a new script in the text editor or in your IDE of choice and then import it.
 2. Import the modules into your script:
 
-
 ```python
 from io_ggltf.Advanced import *
 from io_ggltf.Constants import *
 ```
 
 The second line is optional but will make things easier
+
+Before the next step I highly recommend you familiarise yourself with the [concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts).
 
 Create a bucket first:
 ```python
@@ -36,7 +37,7 @@ And finally export the file:
 File.dump_bucket(bucket)
 ```
 
-And run the script. This will create a `.glb` file containing the cube inside it.
+And run the script. This will create a `MyCube.glb` file containing the cube inside it.
 
 However it will not export UV maps, vertex colors or shape keys; to add those in we need to add the mesh manually.
 
