@@ -15,6 +15,8 @@ checkRedundancy | `bool` | Prevent duplicates. Defaults to `True`
 autoAttach | `bool` | Try to automatically attach itself to it's own node. Defaults to `True`
 name | `str` | Override the name of the mesh.
 
+Returns: `int` ID of the mesh.
+
 ## merged_based_on_hierarchy
 Merge all the meshes in the hierarchy into one, using a custom origin point (top object by default). In case of UV maps, vertex colors and shape keys, all meshes must contain each one specified.
 Get the mesh as seen in viewport
@@ -35,3 +37,5 @@ shapeKeyNormals | `bool` | Should the shape key normals be included
 checkRedundancy | `bool` | Prevent duplicates. Defaults to `True`
 autoAttach | `bool` | Try to automatically attach itself to it's own node. Defaults to `True`
 origin | `tuple` or `str` | Object to use as origin point. Defaults to the same as `topObjectAccessor`
+
+Returns: `int` ID of the merged mesh.

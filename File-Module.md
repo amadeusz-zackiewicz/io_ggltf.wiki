@@ -9,6 +9,8 @@ fileName | `str` |Name of the file which will be exported, without the extension
 binPath | `str` |Relative path from the main file where the binary files will be exported to, defaults to `/bin`
 fileType | `str` |File type, available options:<br />1.  FILE_TYPE_GLTF <br />2. FILE_TYPE_GLB <br />3. FILE_TYPE_GLTF_EMBEDDED <br /> Defaults to `FILE_TYPE_GLB`
 
+Returns: `Bucket`
+
 ## dump_bucket
 Export the bucket to file. This **will delete** the bucket.
 Argument | Type | Description

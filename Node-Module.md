@@ -37,4 +37,4 @@ checkRedundancies | `bool` | Prevent duplicates. Defaults to `False`.
 autoAttachData | `bool` | Automatically gather and attach mesh or skin data using default settings. Defaults to `True`
 inSpace | `bool`, `tuple` or `str` | Override the space which will be used when calculating the transformation of this node, works on the same idea as parent. Takes the same value as parent if set to `None`.
 
-Returns: `list[int]` IDs of the root objects
+Returns: `list[int]` IDs of the root objects.
