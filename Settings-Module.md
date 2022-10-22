@@ -2,7 +2,7 @@
 ### Scene related
 Setting | Default | Description
 :--- | --- | ---
-BUCKET_SETTING_ENFORCE_SCENE | `True` | Automatically create a scene with all top nodes included if no scene has been created when dumping the file.
+BUCKET_SETTING_ENFORCE_SCENE | `True` | Automatically create a scene with all top nodes included if no scene has been created before dumping the file.
 ### Node related
 Setting | Default | Description
 :--- | --- | ---
