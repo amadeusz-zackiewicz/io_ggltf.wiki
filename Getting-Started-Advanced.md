@@ -2,6 +2,8 @@
 
 This a temporary tutorial on how to get a basic model exported.
 
+## Setup
+
 To get started:
 1. Open brand new file with a default cube (add one if you have custom start up file)
 1. Enable the addon inside the preferences
@@ -17,6 +19,9 @@ The second line is optional but will make things easier
 
 Before the next step I highly recommend you familiarise yourself with the [concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts).
 
+
+## Bucket file
+
 Create a bucket first:
 ```python
 bucket = File.create_bucket(filePath="//", filename="MyCube", filetype=FILE_TYPE_GLB)
@@ -25,11 +30,15 @@ the `FILE_TYPE_GLB` comes from the `io_ggltf.Constants`, for details please take
 
 Now let's add the default cube:
 
+## Adding nodes
+
 ```python
 Node.based_on_object(bucket, "Cube")
 ```
 
 More info: [Node Module](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Node-Module)
+
+## Exporting file
 
 And finally export the file:
 
@@ -41,7 +50,23 @@ And run the script. This will create a `MyCube.glb` file containing the cube ins
 
 However it will not export UV maps, vertex colors or shape keys; to add those in we need to add the mesh manually.
 
----
+<details>
+<summary>Full code</summary>
+
+```python
+from io_ggltf.Advanced import *
+from io_ggltf.Constants import *
+
+bucket = File.create_bucket(filePath="//", filename="MyCube", filetype=FILE_TYPE_GLB)
+
+Node.based_on_object(bucket, "Cube")
+
+File.dump_bucket(bucket)
+```
+
+</details>
+
+# Manual mesh
 
 Lets modify the instructions:
 
@@ -60,9 +85,26 @@ There is one more thing to note here, our cube mesh needs to be attached to the 
 
 Now if you export the file again, you will notice that our cube here again, but this time it contains the UV map.
 
----
-
 But what if I wanted to attach my cube mesh to multiple objects?
+
+<details>
+<summary>Full code</summary>
+
+```python
+from io_ggltf.Advanced import *
+from io_ggltf.Constants import *
+
+bucket = File.create_bucket(filePath="//", filename="MyCube", filetype=FILE_TYPE_GLB)
+
+Node.based_on_object(bucket, "Cube", autoAttachData=False)
+Mesh.based_on_object(bucket, "Cube", uvMaps="UVMap")
+
+File.dump_bucket(bucket)
+```
+
+</details>
+
+# Using same mesh for multiple nodes
 
 First lets create an empty object in the scene, named `Empty`, then move it away from center, rotate and scale it randomly.
 
@@ -90,3 +132,28 @@ First you may notice that we no longer specify `autoAttachData=False` on the cub
 Second is that we now assign a variable to hold IDs of the things we added and then use [Attach Module](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Attach-Module) to attach them manually.
 
 If you run the script to export the file again, you will not notice that there are two cubes, one on the expected location and one where the empty was placed, inherting its rotation and scale.
+
+<details>
+<summary>Full code</summary>
+
+```python
+from io_ggltf.Advanced import *
+from io_ggltf.Constants import *
+
+bucket = File.create_bucket(filePath="//", filename="MyCube", filetype=FILE_TYPE_GLB)
+
+Settings.set_setting(bucket, BUCKET_SETTING_NODE_AUTO_ATTACH_DATA, False)
+Settings.set_setting(bucket, BUCKET_SETTING_MESH_AUTO_ATTACH, False)
+
+cubeNode = Node.based_on_object(bucket, "Cube")
+emptyNode = Node.based_on_object(bucket, "Empty")
+
+cubeMesh = Mesh.based_on_object(bucket, "Cube", uvMaps="UVMap")
+
+Attach.mesh_to_node(bucket, cubeMesh, cubeNode)
+Attach.mesh_to_node(bucket, cubeMesh, emptyNode)
+
+File.dump_bucket(bucket)
+```
+
+</details>
