@@ -51,4 +51,4 @@ Argument | Type |Description
 --- | --- | --- 
 setting | `str` | Name of the setting
 
-Eeturns `any` value of the setting.
+Returns: `any` value of the setting.
