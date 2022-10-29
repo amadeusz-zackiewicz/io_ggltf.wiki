@@ -1,4 +1,5 @@
 ## based_on_object
+Create a node based on the object transformations.
 Argument | Type |Description
 --- | --- | --- 
 bucket| `Bucket` |
@@ -8,10 +9,12 @@ checkRedundancies | `bool` | Prevent duplicates. Defaults to `False`.
 name | `str` | Override the name of the node. Default to Object.name.
 autoAttachData | `bool` | Automatically gather and attach mesh or skin data using default settings. Defaults to `True`
 inSpace | `bool`, `tuple` or `str` | Override the space which will be used when calculating the transformation of this node, works on the same idea as parent. Takes the same value as parent if set to `None`.
+sceneID | `int` | ID of the scene to append this node to.
 
 Returns: `int` ID of the node.
 
 ## based_on_hierarchy
+Create a node hierarcht based on the object and its children transformations.
 Argument | Type |Description
 --- | --- | --- 
 bucket| `Bucket` |
@@ -22,10 +25,12 @@ filters | `list[tuple[str, bool]]` | List of filters used to exlude objects and 
 checkRedundancies | `bool` | Prevent duplicates. Defaults to `False`.
 autoAttachData | `bool` | Automatically gather and attach mesh or skin data using default settings. Defaults to `True`
 inSpace | `bool`, `tuple` or `str` | Override the space which will be used when calculating the transformation of this node, works on the same idea as parent. Takes the same value as parent if set to `None`.
+sceneID | `int` | ID of the scene to append the nodes to.
 
 Returns: `int` ID of the root node.
 
 ## based_on_collection
+Create node hierarchies based on all object found in collection.
 Argument | Type |Description
 --- | --- | --- 
 bucket| `Bucket` |
@@ -36,5 +41,14 @@ filters | `list[tuple[str, bool]]` | List of filters used to exlude objects and 
 checkRedundancies | `bool` | Prevent duplicates. Defaults to `False`.
 autoAttachData | `bool` | Automatically gather and attach mesh or skin data using default settings. Defaults to `True`
 inSpace | `bool`, `tuple` or `str` | Override the space which will be used when calculating the transformation of this node, works on the same idea as parent. Takes the same value as parent if set to `None`.
+sceneID | `int` | ID of the scene to append the nodes to.
 
 Returns: `list[int]` IDs of the root objects.
+
+## dummy
+Create a node that has no transformation.
+Argument | Type |Description
+--- | --- | --- 
+bucket| `Bucket` |
+name | `str` | Name of the node.
+sceneID | `int` | ID of the scene to append this node to.
