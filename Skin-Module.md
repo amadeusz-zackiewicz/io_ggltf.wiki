@@ -1,4 +1,5 @@
 ## based_on_object
+Create a skin based on armature object.
 Argument | Type |Description
 --- | --- | --- 
 bucket | `Bucket` |
