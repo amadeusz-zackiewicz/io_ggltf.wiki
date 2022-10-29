@@ -14,5 +14,6 @@
 * [Scene](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Scene-Module)
 * [Settings](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Settings-Module)
 * [Skin](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Skin-Module)
+* [Util](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Util-Module)
 ---
 
