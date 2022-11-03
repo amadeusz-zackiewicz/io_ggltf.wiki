@@ -7,7 +7,7 @@ There are 3 requirements to creating a button:
 
 You can quickly paste a snippet of code with an example button by using the side menu button in the text editor.
 
-![image](/HowTo/images/make_button_img.png)
+<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/make_button_img.png">
 
 Or copy the code below:
 
@@ -30,7 +30,7 @@ This is broken down into 3 parts separated by `/` symbol. First is the name of t
 
 If we run the example code now we will end with up this result:
 
-![image](/HowTo/images/button_example_img.png)
+<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/button_example_img.png">
 
 # Reloading
 Any time the function is modified the code needs to be reloaded. To do this, simply run the script containing the function.
@@ -41,4 +41,4 @@ Currently the only way to remove old buttons is to open the file again.
 # Persistance
 To ensure the buttons are always created as soon as the file is loaded, every script containing the functions must be registered, to do so you can check the following box:
 
-![image](/HowTo/images/register.png)
+<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/register.png">
