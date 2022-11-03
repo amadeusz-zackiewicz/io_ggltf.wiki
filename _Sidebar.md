@@ -1,7 +1,7 @@
 # [Home](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki)
 
 * [Concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts)
-* [How to: Buttons](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/Buttons)
+* [How to: Buttons](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Buttons)
 ---
 # Simple Module
 * Getting started (Simple)
