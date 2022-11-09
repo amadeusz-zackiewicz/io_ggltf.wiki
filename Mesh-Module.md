@@ -10,7 +10,7 @@ uvMaps | `bool` or `list[str]` | Include currently active UV map or explicitly i
 vertexColors | `bool` or `list[str]` | Include currently active vertex color or explicitly include by name. Default to `False`.
 skinID | `int` | ID of the skin to use for bone weights.
 boneInfluenceCount| `int` | Maximum number of bone influences for each vertex. Must be multiple of 4. Defaults to `4`.
-shapeKeys | `list[str]` | Include currently unmuted keys or explicitly include by name. Default to `False`.
+shapeKeys | `bool` or `list[str]` | Include currently unmuted keys or explicitly include by name. Default to `False`.
 shapeKeyNormals | `bool` | Should the shape key normals be included. Defaults to `False`.
 checkRedundancy | `bool` | Prevent duplicates. Defaults to `True`.
 autoAttach | `bool` | Try to automatically attach itself to it's own node. Defaults to `True`.
@@ -34,7 +34,7 @@ uvMaps | `bool` or `list[str]` | Include currently active UV map or explicitly i
 vertexColors | `bool` or `list[str]` | Include currently active vertex color or explicitly include by name, names must match in all included objects. Default to `False`.
 skinID | `int` | ID of the skin to use for bone weights.
 boneInfluenceCount| `int` | Maximum number of bone influences for each vertex. Must be multiple of 4. Defaults to `4`
-shapeKeys | `list[str]` | Include currently unmuted keys or explicitly include by name. Default to `False`.
+shapeKeys | `bool` or `list[str]` | Include currently unmuted keys or explicitly include by name. Default to `False`.
 shapeKeyNormals | `bool` | Should the shape key normals be included, names must match in all included objects. Defaults to `False`.
 checkRedundancy | `bool` | Prevent duplicates. Defaults to `True`.
 autoAttach | `bool` | Try to automatically attach itself to it's own node. Defaults to `True`.
