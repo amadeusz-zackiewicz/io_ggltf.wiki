@@ -16,10 +16,10 @@ BUCKET_SETTING_INCLUDE_MESH | `True` | Should meshes be included on automated op
 BUCKET_SETTING_REDUNDANCY_CHECK_MESH | `True` | Prevents duplicates of the same mesh. [Read more](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Settings-Module#redundancy-checks)
 BUCKET_SETTING_MESH_GET_NORMALS | `True` | Include mesh normals
 BUCKET_SETTING_MESH_GET_TANGENTS | `False` | Include mesh tangents
-~~BUCKET_SETTING_MESH_GET_UVS~~ | ~~`True`~~ | ~~Include currently active UV map~~
-~~BUCKET_SETTING_MESH_GET_VERTEX_COLORS~~ | ~~`False`~~ | ~~Include currently active vertex color~~
-~~BUCKET_SETTING_MESH_GET_SHAPE_KEYS~~ | ~~`False`~~ | ~~Include shape keys~~
-~~BUCKET_SETTING_MESH_GET_SHAPE_KEYS_NORMALS~~ | `False` | ~~Include shape key normals data~~
+BUCKET_SETTING_MESH_GET_UVS | `True` | Include currently active UV map
+BUCKET_SETTING_MESH_GET_VERTEX_COLORS | `False` | Include currently active vertex color
+BUCKET_SETTING_MESH_GET_SHAPE_KEYS | `False` | Include shape keys (unmuted only)
+BUCKET_SETTING_MESH_GET_SHAPE_KEYS_NORMALS | `False` | Include shape key normals data
 BUCKET_SETTING_MESH_MAX_BONES | `4` | Maximum amount of bones that can influence a vertex, it will automatically be converted to a multiple of 4. **Note:** Most software is not capable of handling more then 4 influences. 
 BUCKET_SETTING_MESH_AUTO_ATTACH | `True` | Automatically attach itself to the node.
 ### Skin related
