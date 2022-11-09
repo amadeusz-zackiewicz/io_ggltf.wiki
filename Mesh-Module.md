@@ -24,7 +24,7 @@ Merge all the meshes in the hierarchy into one, using a custom origin point (top
 Argument | Type |Description
 --- | --- | --- 
 bucket| `Bucket` |
-topObjectAccessor | `tuple` or `str | The accessor of the top object.
+topObjectAccessor | `tuple` or `str` | The accessor of the top object.
 blacklist | `set` | Exclude objects and its children.
 filters | `list[tuple]` | List of object filters.
 name | `str` | Specify the name of the mesh. Defaults to `"NewMesh"`
