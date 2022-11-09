@@ -1,4 +1,4 @@
-# Creation
+# Adding
 
 There are 3 requirements to creating a button:
 1. The function must have 2 parameters
@@ -12,10 +12,11 @@ You can quickly paste a snippet of code with an example button by using the side
 Or copy the code below:
 
 ```python
-@MakeButton("My Tab/My Panel/My Button")
+@MakeButton("My Tab/My Panel/My Button", "VIEW_3D")
 def example_func(self, context):
 	#Do stuff here
 	return {"FINISHED"}
+
 ```
 
 There are 2 parameters that the `MakeButton` decorator can take:
@@ -27,6 +28,16 @@ This is broken down into 3 parts separated by `/` symbol. First is the name of t
 2. Which area the button belongs to:
 
  This defaults to `VIEW_3D` which is the 3D viewport, check [here](https://docs.blender.org/api/current/bpy_types_enum_items/space_type_items.html#rna-enum-space-type-items) for more options.
+
+To make a button appear in the NLA editor simply do this:
+
+```python
+@MakeButton("My Tab/My Panel/My Button", "NLA_EDITOR")
+def example_func(self, context):
+	#Do stuff here
+	return {"FINISHED"}
+
+```
 
 If we run the example code now we will end with up this result:
 
