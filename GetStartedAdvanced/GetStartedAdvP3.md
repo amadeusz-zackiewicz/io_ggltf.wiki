@@ -31,8 +31,8 @@ First you need make the code you produced so far into a function, using the side
 ```python
 @MakeButton("My Tab/My Panel/My Button", "VIEW_3D")
 def example_func(self, context):
-	#Do stuff here
-	return {"FINISHED"}
+    #Do stuff here
+    return {"FINISHED"}
 ```
 
 Simply move all your code, except the imports into `#Do stuff here` line and then indent it once like this:
