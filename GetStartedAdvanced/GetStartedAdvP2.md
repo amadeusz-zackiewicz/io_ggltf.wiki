@@ -1,7 +1,7 @@
 # Getting started: Advanced Part 2 - Advanced mesh handling
 
 <div align="right">
-    <a href=https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP2><b>Part 3 - Make it a button</b></a>
+    <a href=https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP3><b>Part 3 - Make it a button</b></a>
 </div>
 
 <details>
@@ -180,5 +180,5 @@ Now if you run the code again you will notice that the mesh is once again attach
 Next part you will learn how to make buttons in order to run the script from outside of the text editor.
 
 <div align="right">
-    <a href=https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP2><b>Part 3 - Make it a button</b></a>
+    <a href=https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP3><b>Part 3 - Make it a button</b></a>
 </div>
