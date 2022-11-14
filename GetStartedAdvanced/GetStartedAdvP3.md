@@ -44,7 +44,7 @@ from io_ggltf.Constants import *
 
 @MakeButton("My Tab/My Panel/My Button", "VIEW_3D")
 def example_func(self, context):
-	bucket = File.create_bucket(filePath="//", fileName="cube_export", binPath="bin/", fileType=FILE_TYPE_GLB)
+    bucket = File.create_bucket(filePath="//", fileName="cube_export", binPath="bin/", fileType=FILE_TYPE_GLB)
 
     cubeNode = Node.based_on_object(bucket, "Cube")
     emptyNode = Node.based_on_object(bucket, "Empty")
@@ -53,7 +53,7 @@ def example_func(self, context):
     Attach.mesh_to_node(bucket, mergedMesh, cubeNode)
 
     File.dump_bucket(bucket)
-	return {"FINISHED"}
+    return {"FINISHED"}
 ```
 
 Before you run the code I recommend you change the `MakeButton` parameters that specify where the button should be located. I will be changing it to `Exports/My shiny panel/My shiny button` and leaving the second paremeter as `VIEW_3D`, which is exactly where I want it already.
