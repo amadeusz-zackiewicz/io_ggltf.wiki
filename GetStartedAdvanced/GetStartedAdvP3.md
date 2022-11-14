@@ -35,7 +35,7 @@ def example_func(self, context):
 	return {"FINISHED"}
 ```
 
-Simple move all your code, except the import into `#Do stuff here` line and then indent it once like this:
+Simply move all your code, except the imports into `#Do stuff here` line and then indent it once like this:
 
 ```python
 
