@@ -64,7 +64,7 @@ Before you run the code you might want to format your text to fix whitespace iss
     <img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvanced/images/formatting.png">
 </div>
 
-Running the code now, you will notice that no file has been exported. That is because now the code will not run unless you press the new button, see your new button simple press the `N` key in 3D viewport.
+Running the code now, you will notice that no file has been exported. That is because now the code will not run unless you press the new button, to see your new button simply press the `N` key in 3D viewport.
 
 <div align="center">
     <img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvanced/images/button_example.png">
