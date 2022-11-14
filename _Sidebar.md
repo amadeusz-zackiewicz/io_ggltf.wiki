@@ -3,11 +3,17 @@
 * [Concepts](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Concepts)
 * [How to: Buttons](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Buttons)
 ---
-# Simple Module
-* Getting started (Simple)
+# Getting started
+* Advanced
+* * [Advanced Part 0 - Preparation](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP0)
+* * [Advanced Part 1 - Exporting basic model](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP1)
+* * [Advanced Part 2 - Advanced mesh handling](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP2)
+* * [Advanced Part 3 - Make it a button](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/GetStartedAdvP3)
 ---
-# Advanced Modules
-* [Getting started (Advanced)](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Getting-Started-Advanced)
+# Simple Module
+* Not yet implemented
+---
+# Advanced Module
 * [Attach](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Attach-Module)
 * [File](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/File-Module)
 * [Mesh](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Mesh-Module)

@@ -7,7 +7,9 @@ There are 3 requirements to creating a button:
 
 You can quickly paste a snippet of code with an example button by using the side menu button in the text editor.
 
-<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/make_button_img.png">
+<div align="center">
+	<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/make_button_img.png">
+</div>
 
 Or copy the code below:
 
@@ -41,15 +43,24 @@ def example_func(self, context):
 
 If we run the example code now we will end with up this result:
 
-<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/button_example_img.png">
+<div align="center">
+	<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/button_example_img.png">
+</div>
 
 # Reloading
 Any time the function is modified the code needs to be reloaded. To do this, simply run the script containing the function.
 
 # Removing
-Currently the only way to remove old buttons is to open the file again.
+Currently the only way to remove old buttons is to open the file again or use the `Purge buttons` button:
+
+
+<div align="center">
+	<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/purge_buttons.png">
+</div>
 
 # Persistance
 To ensure the buttons are always created as soon as the file is loaded, every script containing the functions must be registered, to do so you can check the following box:
 
-<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/register.png">
+<div align="center">
+	<img src="https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/HowTo/images/register.png">
+</div>

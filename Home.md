@@ -1,3 +1,2 @@
-This page is still a work in progress
+Welcome to the gglTF wiki, this page is still a work in progress, please navigate to the page you want using the side bar
 
-# [Get started](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Getting-Started-Advanced)
