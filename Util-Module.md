@@ -21,3 +21,10 @@ Argument | Type |Description
 bucket | `Bucket` |
 pattern | `str` | Regular expression pattern.
 replacement | `str` | Replacement string.
+
+## create_filter
+Create a filter.
+Argument | Type |Description
+--- | --- | --- 
+pattern | `str` | Regular expression pattern.
+whitelist | `bool` | `True` = Whitelist, exclude if the pattern fails to find a match, `False` = Blacklist, exclude if pattern finds a match.
