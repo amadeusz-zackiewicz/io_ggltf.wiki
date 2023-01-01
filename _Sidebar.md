@@ -14,6 +14,7 @@
 * Not yet implemented
 ---
 # Advanced Module
+* [Animation](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Animation-Module)
 * [Attach](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Attach-Module)
 * [File](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/File-Module)
 * [Mesh](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Mesh-Module)
