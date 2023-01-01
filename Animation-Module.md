@@ -6,6 +6,7 @@ bucket| `Bucket` | Bucket to apply this instruction to.
 animDescriber | `AnimationDescriber` | The describer used to describe how the animation should be baked.
 
 ## create_describer
+Function used to create AnimationDescriber object, for more details about this object please check bottom of the page.
 Argument | Type | Description
 --- | --- | ---
 name| `str` | Name of the animation.
