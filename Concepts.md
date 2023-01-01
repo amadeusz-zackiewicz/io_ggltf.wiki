@@ -2,6 +2,7 @@
 Blender and glTF uses different terminology for objects that function identically, here is a quick overview:
 Blender | glTF
 :---: | :---:
+Animation | Animation
 Object | Node
 Bone | Node
 Mesh | Mesh
@@ -23,7 +24,7 @@ Accessor is simply a tuple with 2 or 3 strings inside it which are used to find 
 
 For example `("Cube", None)` will find the object named "Cube" that belongs to the currently open file, while `("Cube", "//imported_library.blend")` will find the object named "Cube" that belongs to file "imported_library.blend". Any time user passes in a literal string, such as "Cube", it will automatically be converted to `("Cube", None)` internally. Bones work on the same basis but require a third string which is simply the name of the bone, and the object must be of `Armature` type.
 
-# `None` means default
+# `None` is default
 Most function parameters are set to `None`, indicating that a value should be pulled from settings or functionality should be ommited. If you wish to override the default behaviour either set value for the parameter or override the default settings using the [Settings](https://github.com/amadeusz-zackiewicz/io_ggltf/wiki/Settings-Module) module.
 
 # Redundancy checks
