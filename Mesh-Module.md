@@ -41,3 +41,7 @@ autoAttach | `bool` | Try to automatically attach itself to it's own node. Defau
 origin | `tuple` or `str` | Object to use as origin point. Defaults to the same as `topObjectAccessor`
 
 Returns: `int` ID of the merged mesh.
+
+## merged_based_on_list
+
+WIP
